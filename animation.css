@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+.overlay{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  flex-direction: column;
+  position: absolute;
+  top: 0;
+  padding: 0px 170px;
+  padding-top: 100px;
+  padding-bottom: 40px;
+}
+.overlay h1{
+  font-size: 60px;
+  font-family: magnetlight;
+  width: 60%;
+}
+.image-card-container{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15%;
+}
+.card {
+  height: 280px;
+  width: 280px;
+  background-color: rgba(255, 255, 255, 0.42);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+  transition: all ease 0.1s;
+  position: relative;
+}
+.text-container p{
+  font-size: 26px;
+  font-family: magnetlight;
+  font-weight: 600;
+  transition: all ease 0.3s;
+}
+
+.card:hover{
+  background-color: #FFFDF5;
+}
+.text-container{
+  height: 4vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card:hover .text-container p{
+  margin-top: -20%;
+}
+.para-container{
+  width: 100%;
+  position: absolute;
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  flex-direction: column;
+  gap: 5px;
+  top: 10%;
+
+
+}
+.para-text-container{
+  gap: 20px;
+   
+  font-size: 15px;
+  position: relative;
+  height: 2vh;
+  width: 100%;
+  overflow: hidden;
+}
+.para-text-container p{
+  font-family: magnetlight;
+  font-size: 12px;
+  position: absolute;
+  left: 10px;
+  bottom: -100%;
+  transition: all ease 0.5s;
+}
+
+.card:hover .para-text-container p{
+  bottom: 0;
+}
+.line-horizontal{
+  height: 1px;
+  width: 0%;
+  background-color: #000;
+  position: absolute;
+  bottom: 20%;
+  left: 10px;
+  transition: all ease 0.5s;
+}
+.card:hover .line-horizontal{
+  width: 90%;
+
+}
+.button-container{
+  position: absolute;
+  display: flex;
+  bottom: 5%;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0px 10px;
+  opacity: 0;
+  transition: all ease 0.5s;
+}
+.button-container p{
+  font-family: magnetlight;
+  font-size: 12px;
+
+}
+.card:hover .button-container{
+  opacity: 1;
+  bottom: 7%;
+}
+.overlay{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    padding-bottom: 40px;
+    
+}
+.overlay img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.image-card-container{
+    
+}

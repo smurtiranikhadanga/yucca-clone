@@ -1,0 +1,324 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  color: #1D1D1B;
+}
+main{
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+nav{
+  height: 10vh;
+  width: 100%;
+  display: flex;
+  padding: 0px 100px;
+  justify-content: space-evenly;
+  position: fixed;
+  border-bottom: 0.3px solid #6c6c64;
+  z-index: 10;
+}
+.logo{
+  display: flex;
+  align-items: center;
+}
+.nav-links{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+}
+.nav-links p{
+  font-family: magnetlight;
+  font-size: 12px;
+  font-weight: 800;
+  color: black;
+}
+.icons{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: end;
+  height: 100%;
+  width: 30%;
+}
+.credit-container{
+  display: flex;
+  gap: 5px;
+  font-family: magnetlight;
+  font-size: 12px;
+}
+.cartsvg,.profilesvg{
+  border: 1px solid #1D1D1B;
+  border-radius: 2px;
+  padding: 2px;
+}
+.svg-icons{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.hero{
+  height: 100vh;
+  width: 100%;
+  background-color: #6c6c64;
+  position: relative;
+
+
+}
+.hero img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.overlay{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  flex-direction: column;
+  position: absolute;
+  top: 0;
+  padding: 0px 170px;
+  padding-top: 100px;
+  padding-bottom: 40px;
+}
+.overlay h1{
+  font-size: 60px;
+  font-family: magnetlight;
+  width: 60%;
+}
+.card-container{
+  display: flex;
+  gap: 20px;
+}
+.card {
+  height: 280px;
+  width: 280px;
+  background-color: rgba(255, 255, 255, 0.42);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+  transition: all ease 0.1s;
+  position: relative;
+}
+.text-container p{
+  font-size: 26px;
+  font-family: magnetlight;
+  font-weight: 600;
+  transition: all ease 0.3s;
+}
+
+.card:hover{
+  background-color: #FFFDF5;
+}
+.text-container{
+  height: 4vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card:hover .text-container p{
+  margin-top: -20%;
+}
+.para-container{
+  width: 100%;
+  position: absolute;
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  flex-direction: column;
+  gap: 5px;
+  top: 10%;
+
+
+}
+.para-text-container{
+  gap: 20px;
+   
+  font-size: 15px;
+  position: relative;
+  height: 2vh;
+  width: 100%;
+  overflow: hidden;
+}
+.para-text-container p{
+  font-family: magnetlight;
+  font-size: 12px;
+  position: absolute;
+  left: 10px;
+  bottom: -100%;
+  transition: all ease 0.5s;
+}
+
+.card:hover .para-text-container p{
+  bottom: 0;
+}
+.line-horizontal{
+  height: 1px;
+  width: 0%;
+  background-color: #000;
+  position: absolute;
+  bottom: 20%;
+  left: 10px;
+  transition: all ease 0.5s;
+}
+.card:hover .line-horizontal{
+  width: 90%;
+}
+.button-container{
+  position: absolute;
+  display: flex;
+  bottom: 5%;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0px 10px;
+  opacity: 0;
+  transition: all ease 0.5s;
+}
+.button-container p{
+  font-family: magnetlight;
+  font-size: 12px;
+
+}
+.card:hover .button-container{
+  opacity: 1;
+  bottom: 7%;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+/* main{
+  width: 100%;
+  background-color: aquamarine;
+} */
+
+.con{
+  height: 100%;
+  width: 100%;
+  background-color: #DFDAC6;
+}
+
+.marquee{
+  height: 100vh;
+  width: 100%;
+  background-color:#DFDAC6;
+  position: relative;
+}
+
+.marquee img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  scale: 0.5;
+}
+
+.marquee-overlay{
+  height: 100%;
+  width: 100%;
+  background-color: transparent;
+  position: absolute;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   gap: 10px;
+   flex-direction: column;
+}
+
+.marquee-div{
+  height: 10vh;
+  width: 100%;
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.marquee-container{
+  flex-shrink: 0;
+  /* magnet light */
+  /* agar width 100px di toh woh atak ke chalega hence give fit content */
+  /* background-color: yellow; */
+}
+
+.marquee-container h1{
+  /* magnet light */
+  font-family: magnetlight;
+  font-size: 50px;
+  font-weight: 400px;
+}
+
+/* @keyframes identifier - identifier par sarae animations lagenege */
+/* keyframes decide from where to start */
+
+@keyframes hi{
+  /* start = 0% */
+  /* kaha rakhna hai = 0% */
+  0%{
+    transform: translateX(0%);
+  }
+
+  100%{
+    transform: translateX(-50%);
+  }
+}
+
+
+.marquee-div-top{
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: hi 12s linear infinite;
+
+}
+
+
+.marquee-div-bottom{
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: marque-track-bottom 12s linear infinite;
+
+}
+.marquee-text{
+  display: flex;
+  background-color: #DFDAC6;
+  align-items: center;
+  justify-content: center;
+
+}
+.marquee-text p{
+  font-size: 30px;
+}
+
+@keyframes marque-track-bottom{
+  0%{
+    transform: translateX(-50%);
+  }
+
+  100%{
+    transform: translateX(0%);
+  }
+}
